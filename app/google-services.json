@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "816352134579",
+    "project_id": "certamenultimo",
+    "storage_bucket": "certamenultimo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816352134579:android:aca1dbb6e39af317eab7c6",
+        "android_client_info": {
+          "package_name": "cl.ipvg.certamen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYLWHPMArvBLPZBi3DcSHaQeCv0AG1Qa0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
